@@ -39,6 +39,39 @@ body{
     margin: 0;
 }
 
+.menu{
+    @include flexbox(space-between);
+    background-color: $white;
+    padding: 20px 50px;
+    width: 100%;
+    height: 140px;
+    top: 0;
+    position: fixed;
+    box-sizing: border-box;
+    left: -100%;
+    transition: all .25s ease;
+
+
+    &.show_cart{
+        left: 0; 
+    }
+    img{
+        width: 30px;
+        cursor: pointer;
+    }
+    img:hover{
+        transform: scale(1.1);
+    }
+    a{
+        text-decoration: none;
+        color: $colorBack;
+        font-weight: 500; 
+    }
+    a:hover{
+        transform: scale(1.1);
+    }
+}
+
 header{
     @include header;
     @include flexbox(space-between);
@@ -49,7 +82,27 @@ header{
             width:100%;
         }
     }
-   
+ .circulo {
+    position: relative;
+    display: inline-block;
+     .count {
+        background-color: red;
+        height: 25px;
+        width: 25px;
+        border-radius: 50%;
+        color: $white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: absolute;
+        top: -10%;
+        right: -20px;
+        transform: translate(-50%);
+        cursor: pointer;
+        font-size: 1rem;
+    }
+ }   
+
 }
 .banner{
     width: 100%;
@@ -84,6 +137,14 @@ header{
     article{
         cursor: pointer;
         text-align: center;
+        & .red{
+            color: rgb(149, 20, 20);
+            font-weight: 600;
+        }
+        & .blue{
+            color: rgb(68, 68, 218);
+            font-weight: 600;
+        }
     }
     img{
         width: 200px;
@@ -98,6 +159,29 @@ header{
         font-weight: 300;
         font-size: 15px;
     }
+    .btn_añadir{
+        border: none; 
+        font-weight: 500;
+        color: $white;
+        background-color: #1d1d1d;
+        padding: 20px 50px;
+        margin-bottom: 50px;
+        display: flex;
+        align-content: center;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+        cursor: pointer;
+        > img {
+            margin: 0 auto; 
+            width: 15px;
+            display: block;
+            line-height: 1;
+        }
+    }
+    .btn_añadir:hover{
+        opacity: .9;
+     }
 }
 .cart{
     width: 600px;
@@ -106,9 +190,14 @@ header{
     box-sizing: border-box;
     height: 100%;
     position: fixed;
-    right: 100%;
+    right: -100%;
     top: 100px;
     box-shadow: -19px -1px 22px -15px rgb(0, 0, 0, .30);
+    transition: all .25s ease;
+    
+    &.show{
+        right: 0;
+    }
     .cart__title{
         width: 100%;
         text-align: center;
@@ -136,7 +225,34 @@ header{
     div .delete-icon{
         width: 100%;
     }
+    .buy_button{
+        background-color: grey;
+        border: none;
+        border-radius: 50px;
+        padding: 15px;
+        width: 300px;
+        display: block;
+        margin: 30px auto;
+        cursor: pointer;
+    &.toogle{
+        background-color: aquamarine;
+    }
+    }
 }
+
+@media(max-width: 799px){
+    .btn_añadir{
+        width: 95%;
+    }
+    .count{
+        width: 20px;
+        height: 20px;
+        background-color: blue;
+        font-size: 9px;
+        
+    }
+}
+
 @media (max-width: 820px){
     header{
         padding: 15px;

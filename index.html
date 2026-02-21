@@ -8,90 +8,139 @@
     <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="./styless.css">
     <title>Tienda Adidas</title>
+    <script src="./functions.js" defer></script>
 </head>
 <body>
 
     <header class="header">
-        <i><img src="./img/menu-abierto.png" alt="" class="header__icon"></i>
+        <i><img src="./img/menu.svg" alt="" class="header__icon"></i>
         <img src="./img/vecteezy_adidas-logo-png-adidas-icon-transparent-png_19766241.png" alt="logo" class="header__logo">
-        <i><img src="./img/cesta-de-la-compra.png" alt="" class="header__icon"></i>
+        <div class="circulo"> <img src="./img/shopping-cart.svg" alt="" class="header__icon" ><span class="count">0</span></div>
     </header>
 
-    <main>
+    <main>  
 
         <section class="banner">
             <h1 class="banner__title">Producto Nuevos</h1>
             <p class="banner__text">Conoce nuestros productos</p>
         </section>
 
-        <section class="products">
+        <section class="products" id="productos">
 
-            <article>
+            <article >
+                <div class="mouse">
                 <img  class="products__img" src="./img/jersey-nike-nfl-chiefs-patrick-mahomes-15-home-game-is-67NW-KCGH-7GF-2NA-2.png" alt="Jersey">
-                <h3 class="products__title">Jersey</h3>
+                <h3 class="products__title" id="txt">Jersey</h3>
                 <p class="products__text">$2,000.00</p>
+                </div>
+                <button class = "btn_añadir" id="1">Añadir al carrito<img src="./img/shopping-bag.svg" alt=""></button>
             </article>
 
             <article>
+                <div class="mouse">
                 <img class="products__img"src="./img/chamarra.jpeg" alt="Chamarra">
                 <h3 class="products__title" >Chamarra</h3>
                 <p class="products__text">$2,000.00</p>
+                </div>
+                 <button class = "btn_añadir" id="2">Añadir al carrito<img src="./img/shopping-bag.svg" alt=""></button>
             </article>
 
             <article>
+                <div class="mouse">
                 <img class="products__img"src="./img/tenis.jpeg" alt="Tenis">
                 <h3 class="products__title">Tenis</h3>
-                <p class="products__text">$2,000.00</p>
+                <p class="products__text">$2,000.00</p> 
+                 </div>
+                <button class = "btn_añadir" id="3">Añadir al carrito<img src="./img/shopping-bag.svg" alt=""></button>
             </article>
 
             <article>
+                <div class="mouse">
                 <img  class="products__img" src="./img/jersey-nike-nfl-chiefs-patrick-mahomes-15-home-game-is-67NW-KCGH-7GF-2NA-2.png" alt="Jersey">
                 <h3 class="products__title">Jersey</h3>
                 <p class="products__text">$2,000.00</p>
+                </div>
+                <button class = "btn_añadir" id="4">Añadir al carrito<img src="./img/shopping-bag.svg" alt=""></button>
             </article>
 
             <article>
+                <div class="mouse">
                 <img class="products__img"src="./img/chamarra.jpeg" alt="Chamarra">
                 <h3 class="products__title" >Chamarra</h3>
                 <p class="products__text">$2,000.00</p>
+              </div>
+              <button class = "btn_añadir" id="5">Añadir al carrito<img src="./img/shopping-bag.svg" alt=""></button>
             </article>
 
             <article>
+                <div class="mouse">
                 <img class="products__img"src="./img/tenis.jpeg" alt="Tenis">
                 <h3 class="products__title">Tenis</h3>
                 <p class="products__text">$2,000.00</p>
+                </div>
+                <button class = "btn_añadir" id="6">Añadir al carrito<img src="./img/shopping-bag.svg" alt=""></button>
             </article>
 
             <article>
+                <div class="mouse">
                 <img  class="products__img" src="./img/jersey-nike-nfl-chiefs-patrick-mahomes-15-home-game-is-67NW-KCGH-7GF-2NA-2.png" alt="Jersey">
                 <h3 class="products__title">Jersey</h3>
                 <p class="products__text">$2,000.00</p>
+              </div>
+              <button class = "btn_añadir" id="7">Añadir al carrito<img src="./img/shopping-bag.svg" alt=""></button>
             </article>
 
-            <article>
+            <article>   
+                <div class="mouse">
                 <img class="products__img"src="./img/chamarra.jpeg" alt="Chamarra">
                 <h3 class="products__title" >Chamarra</h3>
                 <p class="products__text">$2,000.00</p>
+                </div>
+                <button class = "btn_añadir" id="8">Añadir al carrito<img src="./img/shopping-bag.svg" alt=""></button>
             </article>
 
             <article>
+                <div class="mouse">
                 <img class="products__img"src="./img/tenis.jpeg" alt="Tenis">
                 <h3 class="products__title">Tenis</h3>
                 <p class="products__text">$2,000.00</p>
+                 </div>
+                 <button class = "btn_añadir" id="9">Añadir al carrito<img src="./img/shopping-bag.svg" alt=""></button>
             </article>
+
+            <article>
+                <div class="mouse">
+                <img  class="products__img" src="./img/jersey-nike-nfl-chiefs-patrick-mahomes-15-home-game-is-67NW-KCGH-7GF-2NA-2.png" alt="Jersey">
+                <h3 class="products__title">Jersey</h3>
+                <p class="products__text">$2,000.00</p>
+                </div>
+                <button class = "btn_añadir" id="10">Añadir al carrito<img src="./img/shopping-bag.svg" alt=""></button>
+            </article>
+
+            
            
             
 
         </section>
 
-        <section class="cart">
+        <section class="cart" id="carrito">
             <h2 class="cart__title">CARRITO</h2>
-            <div class="cart__container">
-                <img class="cart__img" src="./img/chamarra.jpeg" alt="">
-                <p>Chamarra</p>
-                <p>$1,700</p>
-                <i><img src="./img/borrar.png" alt="Icono Quitar" class="delete-icon"></i>
+            
+            <div>
+                <ul class="cart__items"></ul>
             </div>
+
+            <div>
+                <button class="buy_button">Comprar</button>
+            </div>
+        </section>
+
+        <section class="menu">
+                <img src="./img/x.svg" alt="">
+                <a href="">Home</a>
+                <a href="">About us</a>
+                <a href="">Favorites</a>
+                <a href="">Contact</a>
         </section>
     </main>
 
